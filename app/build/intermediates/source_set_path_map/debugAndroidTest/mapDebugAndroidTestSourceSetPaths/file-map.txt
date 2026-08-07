@@ -1,0 +1,4 @@
+com.example.localdocs.test.app-androidTest-0 E:\ISKCON\HG Nitaicarana Krpa Dasa Prabhu\LocalDocsApp3\app\build\generated\res\resValues\androidTest\debug
+com.example.localdocs.test.app-mergeDebugAndroidTestResources-1 E:\ISKCON\HG Nitaicarana Krpa Dasa Prabhu\LocalDocsApp3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.localdocs.test.app-mergeDebugAndroidTestResources-2 E:\ISKCON\HG Nitaicarana Krpa Dasa Prabhu\LocalDocsApp3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.localdocs.test.app-debugAndroidTest-3 E:\ISKCON\HG Nitaicarana Krpa Dasa Prabhu\LocalDocsApp3\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

@@ -1,0 +1,4 @@
+#Sat Aug 08 02:17:19 BDT 2026
+base.0=E\:\\ISKCON\\HG Nitaicarana Krpa Dasa Prabhu\\LocalDocsApp3\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex
